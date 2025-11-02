@@ -1,0 +1,18 @@
+/* small extras for Dashboard */
+.city-grid{}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.brand h1 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .brand h1 {
+    font-size: 1.1rem;
+  }
+}

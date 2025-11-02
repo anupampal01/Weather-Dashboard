@@ -1,0 +1,19 @@
+.search-input{
+  background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 10px;border-radius:8px;color:var(--text);min-width:180px;
+}
+.search-input::placeholder{color:var(--muted)}
+.search-bar {
+  display: flex;
+  gap: 8px;
+}
+.search-bar input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+@media (max-width: 600px) {
+  .search-bar {
+    flex-direction: column;
+  }
+}
